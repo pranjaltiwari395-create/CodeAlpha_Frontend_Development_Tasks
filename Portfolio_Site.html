@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranjal Tiwari | Portfolio</title>
+  <style>
+    :root{
+      --primary:#4f46e5;
+      --dark:#111;
+      --light:#fff;
+      --gray:#777;
+      --bg:#f5f5f5;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins, sans-serif;scroll-behavior:smooth;}
+    body{background:var(--bg);color:var(--dark);}    
+    header{position:fixed;top:0;left:0;width:100%;background:var(--light);display:flex;justify-content:space-between;align-items:center;padding:15px 50px;box-shadow:0 2px 10px rgba(0,0,0,0.1);z-index:1000;}
+    header a{margin-left:20px;text-decoration:none;color:var(--dark);font-weight:500;transition:.3s;}
+    header a:hover{color:var(--primary);}    
+    .hero{display:flex;justify-content:center;align-items:center;flex-direction:column;height:100vh;padding:0 20px;text-align:center;background:linear-gradient(to bottom right, #eef, #fff);} 
+    .hero h1{font-size:3rem;margin-bottom:10px;}    
+    .hero p{font-size:1.2rem;color:var(--gray);}    
+    .section{padding:80px 60px;} 
+    h2{font-size:2.2rem;margin-bottom:25px;text-align:center;}    
+    /* About */
+    .about{text-align:center;max-width:800px;margin:auto;font-size:1.1rem;color:var(--gray);}    
+    /* Skills */
+    .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;max-width:900px;margin:auto;}
+    .skill-box{padding:20px;background:var(--light);border-radius:15px;box-shadow:0 2px 8px rgba(0,0,0,0.1);text-align:center;font-weight:500;transition:.3s;}
+    .skill-box:hover{transform:translateY(-5px);}    
+    /* Projects */
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+    .project-card{background:var(--light);border-radius:15px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.1);transition:.3s;}
+    .project-card:hover{transform:scale(1.03);}    
+    .project-card img{width:100%;height:180px;object-fit:cover;}
+    .project-text{padding:15px;}
+    /* Contact */
+    .contact{text-align:center;}
+    .contact a{display:inline-block;margin:10px;text-decoration:none;color:var(--light);background:var(--primary);padding:12px 25px;border-radius:8px;transition:.3s;}
+    .contact a:hover{opacity:.85;}    
+    footer{text-align:center;padding:20px 0;color:var(--gray);}  
+  </style>
+</head>
+<body>
+
+<header>
+  <h3>Pranjal</h3>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Hello, I'm Pranjal Tiwari</h1>
+  <p>Data Analyst Aspirant | Developer | Singer | Tech Enthusiast</p>
+</section>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p class="about">I am a BCA 1st-year student at IPS Academy with strong interests in Data Analytics, Web Development, and Problem Solving. I have participated in multiple inter-college competitions, won awards in singing and tech events, and built projects like React apps, AI tools, and more.</p>
+</section>
+
+<section id="skills" class="section">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill-box">HTML</div>
+    <div class="skill-box">CSS</div>
+    <div class="skill-box">JavaScript</div>
+    <div class="skill-box">Python</div>
+    <div class="skill-box">React.js</div>
+    <div class="skill-box">Power BI</div>
+    <div class="skill-box">MS Excel</div>
+    <div class="skill-box">Data Analysis</div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" />
+      <div class="project-text"><h3>ChatGPT-like AI Platform</h3><p>Built during hackathon using React.js. Appreciated by faculty.</p></div>
+    </div>
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1523475496153-3d6cc3000a58" />
+      <div class="project-text"><h3>Netflix Clone</h3><p>Developed using HTML, CSS, and basic React components.</p></div>
+    </div>
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40" />
+      <div class="project-text"><h3>AI Detector Tool</h3><p>A tool to analyze chat logs and detect AI-generated responses.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <h2>Contact Me</h2>
+  <p>Let's build something amazing together!</p>
+  <a href="mailto:pranjaltiwari395@gmail.com">Email Me</a>
+  <a href="https://github.com/" target="_blank">GitHub</a>
+  <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+</section>
+
+<footer>
+  © 2025 Pranjal Tiwari. All Rights Reserved.
+</footer>
+
+</body>
+</html>
